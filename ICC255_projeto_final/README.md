@@ -11,7 +11,7 @@ No terminal, instale pandas e execute:
     python skills/fitodiagnostico/agente.py --taxonomia "Moniliophthora perniciosa"
 
 ## OpenClaw
-Copie skills/fitodiagnostico para a pasta skills do workspace. Execute openclaw skills list e teste em uma nova sessão. A integração não foi executada.
+Copie skills/fitodiagnostico para a pasta skills do workspace. Execute openclaw skills list e teste em uma nova sessão. A integração foi executada.
 
 ## Resultados
 Os testes locais usam descrições fictícias. O arquivo resultados.json mantém os resultados anteriores e resultados_locais_50.json contém a nova execução local. A consulta NCBI foi implementada, mas não pôde ser confirmada por falta de conexão. Não há diagnóstico definitivo.
