@@ -1,0 +1,3801 @@
+[
+  {
+    "texto": "Bananeira com riscos castanhos por baixo das folhas e tecido morto",
+    "esperado": "B1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0011163190010847757
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B1",
+            "cultura": "banana",
+            "doenca": "sigatoka-negra",
+            "agente": "Pseudocercospora fijiensis",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias marrons",
+              "face inferior",
+              "necrose",
+              "bordas irregulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 3,
+            "concordancias": [
+              "estrias marrons",
+              "face inferior",
+              "necrose"
+            ],
+            "nao_informados": [
+              "bordas irregulares"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "bordas irregulares",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0008379470000363654
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Na banana aparecem riscos escuros na parte de baixo da folha",
+    "esperado": "B1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00021717100025853142
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B1",
+            "cultura": "banana",
+            "doenca": "sigatoka-negra",
+            "agente": "Pseudocercospora fijiensis",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias marrons",
+              "face inferior",
+              "necrose",
+              "bordas irregulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "estrias marrons",
+              "face inferior"
+            ],
+            "nao_informados": [
+              "necrose",
+              "bordas irregulares"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "necrose",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0004644559994630981
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Folhas da bananeira com manchas de contorno desigual e partes mortas",
+    "esperado": "B1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00023513700034527574
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B1",
+            "cultura": "banana",
+            "doenca": "sigatoka-negra",
+            "agente": "Pseudocercospora fijiensis",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias marrons",
+              "face inferior",
+              "necrose",
+              "bordas irregulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "necrose",
+              "bordas irregulares"
+            ],
+            "nao_informados": [
+              "estrias marrons",
+              "face inferior"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "estrias marrons",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0005120259993418586
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Banana com estrias marrons e manchas irregulares",
+    "esperado": "B1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B1",
+            "cultura": "banana",
+            "doenca": "sigatoka-negra",
+            "agente": "Pseudocercospora fijiensis",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias marrons",
+              "face inferior",
+              "necrose",
+              "bordas irregulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 1,
+            "concordancias": [
+              "estrias marrons"
+            ],
+            "nao_informados": [
+              "face inferior",
+              "necrose",
+              "bordas irregulares"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "face inferior",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00020807700093428139
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B1",
+            "cultura": "banana",
+            "doenca": "sigatoka-negra",
+            "agente": "Pseudocercospora fijiensis",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias marrons",
+              "face inferior",
+              "necrose",
+              "bordas irregulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "estrias marrons",
+              "bordas irregulares"
+            ],
+            "nao_informados": [
+              "face inferior",
+              "necrose"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "face inferior",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0003437079994910164
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Bananeira com riscos amarelados na parte de cima da folha",
+    "esperado": "B2",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00024858699907781556
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B2",
+            "cultura": "banana",
+            "doenca": "sigatoka-amarela",
+            "agente": "Mycosphaerella musicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias amarelas",
+              "face superior",
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "estrias amarelas",
+              "face superior"
+            ],
+            "nao_informados": [
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "lesões elípticas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00040871400051400997
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Banana com manchas ovais de contorno bem definido",
+    "esperado": "B2",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00020284899983380456
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B2",
+            "cultura": "banana",
+            "doenca": "sigatoka-amarela",
+            "agente": "Mycosphaerella musicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias amarelas",
+              "face superior",
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "nao_informados": [
+              "estrias amarelas",
+              "face superior"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "estrias amarelas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00038639999911538325
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Folhas da banana com linhas amarelas e lesões alongadas",
+    "esperado": "B2",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0003031880005437415
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B2",
+            "cultura": "banana",
+            "doenca": "sigatoka-amarela",
+            "agente": "Mycosphaerella musicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias amarelas",
+              "face superior",
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "estrias amarelas",
+              "lesões elípticas"
+            ],
+            "nao_informados": [
+              "face superior",
+              "bordas regulares"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "face superior",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0005095430005894741
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Banana com estrias amarelas na face superior",
+    "esperado": "B2",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B2",
+            "cultura": "banana",
+            "doenca": "sigatoka-amarela",
+            "agente": "Mycosphaerella musicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias amarelas",
+              "face superior",
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "estrias amarelas",
+              "face superior"
+            ],
+            "nao_informados": [
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "lesões elípticas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00024581299840065185
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B2",
+            "cultura": "banana",
+            "doenca": "sigatoka-amarela",
+            "agente": "Mycosphaerella musicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "estrias amarelas",
+              "face superior",
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "estrias amarelas",
+              "face superior"
+            ],
+            "nao_informados": [
+              "lesões elípticas",
+              "bordas regulares"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "lesões elípticas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00030909699853509665
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "As folhas novas da banana amarelaram e o fruto ficou marrom",
+    "esperado": "B3",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0003421749988774536
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B3",
+            "cultura": "banana",
+            "doenca": "moko",
+            "agente": "Ralstonia solanacearum",
+            "tipo": "bactéria",
+            "sintomas": [
+              "folhas jovens amarelas",
+              "folhas quebradas",
+              "podridão seca",
+              "fruto pardo"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "folhas jovens amarelas",
+              "fruto pardo"
+            ],
+            "nao_informados": [
+              "folhas quebradas",
+              "podridão seca"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "folhas quebradas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0003821339996648021
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Bananeira com folhas partidas e apodrecimento seco",
+    "esperado": "B3",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00027571700047701597
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B3",
+            "cultura": "banana",
+            "doenca": "moko",
+            "agente": "Ralstonia solanacearum",
+            "tipo": "bactéria",
+            "sintomas": [
+              "folhas jovens amarelas",
+              "folhas quebradas",
+              "podridão seca",
+              "fruto pardo"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "folhas quebradas",
+              "podridão seca"
+            ],
+            "nao_informados": [
+              "folhas jovens amarelas",
+              "fruto pardo"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "folhas jovens amarelas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0004496440014918335
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Fruto da banana escurecido e folhas novas amarelas",
+    "esperado": "B3",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00023851300102251116
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B3",
+            "cultura": "banana",
+            "doenca": "moko",
+            "agente": "Ralstonia solanacearum",
+            "tipo": "bactéria",
+            "sintomas": [
+              "folhas jovens amarelas",
+              "folhas quebradas",
+              "podridão seca",
+              "fruto pardo"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "folhas jovens amarelas",
+              "fruto pardo"
+            ],
+            "nao_informados": [
+              "folhas quebradas",
+              "podridão seca"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "folhas quebradas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0004433049998624483
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Banana com podridão seca e fruto pardo",
+    "esperado": "B3",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B3",
+            "cultura": "banana",
+            "doenca": "moko",
+            "agente": "Ralstonia solanacearum",
+            "tipo": "bactéria",
+            "sintomas": [
+              "folhas jovens amarelas",
+              "folhas quebradas",
+              "podridão seca",
+              "fruto pardo"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "podridão seca",
+              "fruto pardo"
+            ],
+            "nao_informados": [
+              "folhas jovens amarelas",
+              "folhas quebradas"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "folhas jovens amarelas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00023444599901267793
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B3",
+            "cultura": "banana",
+            "doenca": "moko",
+            "agente": "Ralstonia solanacearum",
+            "tipo": "bactéria",
+            "sintomas": [
+              "folhas jovens amarelas",
+              "folhas quebradas",
+              "podridão seca",
+              "fruto pardo"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "podridão seca",
+              "fruto pardo"
+            ],
+            "nao_informados": [
+              "folhas jovens amarelas",
+              "folhas quebradas"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "folhas jovens amarelas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0006043929988663876
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Bananeira murcha com cheiro ruim e base apodrecida",
+    "esperado": "B4",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B4",
+            "cultura": "banana",
+            "doenca": "podridão-mole",
+            "agente": "Erwinia carotovora (nome da fonte)",
+            "tipo": "bactéria",
+            "sintomas": [
+              "rizoma podre",
+              "odor fétido",
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 1,
+            "concordancias": [
+              "murcha"
+            ],
+            "nao_informados": [
+              "rizoma podre",
+              "odor fétido",
+              "pseudocaule podre"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "rizoma podre",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00024004400074773002
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B4",
+            "cultura": "banana",
+            "doenca": "podridão-mole",
+            "agente": "Erwinia carotovora (nome da fonte)",
+            "tipo": "bactéria",
+            "sintomas": [
+              "rizoma podre",
+              "odor fétido",
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 3,
+            "concordancias": [
+              "rizoma podre",
+              "odor fétido",
+              "murcha"
+            ],
+            "nao_informados": [
+              "pseudocaule podre"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "pseudocaule podre",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0004562229987641331
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "O rizoma da banana está apodrecendo e tem mau cheiro",
+    "esperado": "B4",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00037026599966338836
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B4",
+            "cultura": "banana",
+            "doenca": "podridão-mole",
+            "agente": "Erwinia carotovora (nome da fonte)",
+            "tipo": "bactéria",
+            "sintomas": [
+              "rizoma podre",
+              "odor fétido",
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "rizoma podre",
+              "odor fétido"
+            ],
+            "nao_informados": [
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "murcha",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0004284030001144856
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Banana com pseudocaule apodrecido e folhas murchas",
+    "esperado": "B4",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00041460200009169057
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B4",
+            "cultura": "banana",
+            "doenca": "podridão-mole",
+            "agente": "Erwinia carotovora (nome da fonte)",
+            "tipo": "bactéria",
+            "sintomas": [
+              "rizoma podre",
+              "odor fétido",
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "nao_informados": [
+              "rizoma podre",
+              "odor fétido"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "rizoma podre",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00047086499944271054
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Banana com rizoma podre e odor fétido",
+    "esperado": "B4",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B4",
+            "cultura": "banana",
+            "doenca": "podridão-mole",
+            "agente": "Erwinia carotovora (nome da fonte)",
+            "tipo": "bactéria",
+            "sintomas": [
+              "rizoma podre",
+              "odor fétido",
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "rizoma podre",
+              "odor fétido"
+            ],
+            "nao_informados": [
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "murcha",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0002525830004742602
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "B4",
+            "cultura": "banana",
+            "doenca": "podridão-mole",
+            "agente": "Erwinia carotovora (nome da fonte)",
+            "tipo": "bactéria",
+            "sintomas": [
+              "rizoma podre",
+              "odor fétido",
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "fonte": "https://www.atermaisdigital.cnptia.embrapa.br/web/banana/doencas",
+            "pontos": 2,
+            "concordancias": [
+              "rizoma podre",
+              "odor fétido"
+            ],
+            "nao_informados": [
+              "murcha",
+              "pseudocaule podre"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "murcha",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00031066900010046083
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Cupuaçuzeiro com muitos brotos nos lados dos galhos e ramos grossos",
+    "esperado": "C1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.00029076900136715267
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "C1",
+            "cultura": "cupuaçu",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos laterais",
+              "ramos engrossados",
+              "flores secas",
+              "frutos escuros"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1001051/1/DoencasdoCupuacuzeiro.pdf",
+            "pontos": 2,
+            "concordancias": [
+              "brotos laterais",
+              "ramos engrossados"
+            ],
+            "nao_informados": [
+              "flores secas",
+              "frutos escuros"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "flores secas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.0007008949996816227
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Cupuaçu com flores ressecadas e frutos escurecidos",
+    "esperado": "C1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.00012459400022635236
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "C1",
+            "cultura": "cupuaçu",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos laterais",
+              "ramos engrossados",
+              "flores secas",
+              "frutos escuros"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1001051/1/DoencasdoCupuacuzeiro.pdf",
+            "pontos": 2,
+            "concordancias": [
+              "flores secas",
+              "frutos escuros"
+            ],
+            "nao_informados": [
+              "brotos laterais",
+              "ramos engrossados"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "brotos laterais",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.00022157700004754588
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Galhos do cupuaçu ficaram grossos e nasceram brotações laterais",
+    "esperado": "C1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.0001414580001437571
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "C1",
+            "cultura": "cupuaçu",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos laterais",
+              "ramos engrossados",
+              "flores secas",
+              "frutos escuros"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1001051/1/DoencasdoCupuacuzeiro.pdf",
+            "pontos": 2,
+            "concordancias": [
+              "brotos laterais",
+              "ramos engrossados"
+            ],
+            "nao_informados": [
+              "flores secas",
+              "frutos escuros"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "flores secas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.0002189129991165828
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Cupuaçu com ramos engrossados e flores secas",
+    "esperado": "C1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "C1",
+            "cultura": "cupuaçu",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos laterais",
+              "ramos engrossados",
+              "flores secas",
+              "frutos escuros"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1001051/1/DoencasdoCupuacuzeiro.pdf",
+            "pontos": 2,
+            "concordancias": [
+              "ramos engrossados",
+              "flores secas"
+            ],
+            "nao_informados": [
+              "brotos laterais",
+              "frutos escuros"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "brotos laterais",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.00011301699851173908
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "C1",
+            "cultura": "cupuaçu",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos laterais",
+              "ramos engrossados",
+              "flores secas",
+              "frutos escuros"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1001051/1/DoencasdoCupuacuzeiro.pdf",
+            "pontos": 2,
+            "concordancias": [
+              "ramos engrossados",
+              "flores secas"
+            ],
+            "nao_informados": [
+              "brotos laterais",
+              "frutos escuros"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "brotos laterais",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.00016021699957491364
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Mandioca com brotações delgadas e pouca distância entre os nós",
+    "esperado": "M1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.00026949799939757213
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "M1",
+            "cultura": "mandioca",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Rhizoctonia theobromae",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos finos",
+              "morte descendente",
+              "internódios curtos",
+              "necrose vascular"
+            ],
+            "fonte": "https://www.embrapa.br/web/mandioca-e-fruticultura/vassoura-de-bruxa-da-mandioca",
+            "pontos": 2,
+            "concordancias": [
+              "brotos finos",
+              "internódios curtos"
+            ],
+            "nao_informados": [
+              "morte descendente",
+              "necrose vascular"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "morte descendente",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório. Suspeita de praga quarentenária: avise a Defesa Agropecuária estadual e não movimente material vegetal.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.0002655120006238576
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Ramos da mandioca morrendo da ponta para baixo",
+    "esperado": "M1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 9.707299977890216e-05
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "M1",
+            "cultura": "mandioca",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Rhizoctonia theobromae",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos finos",
+              "morte descendente",
+              "internódios curtos",
+              "necrose vascular"
+            ],
+            "fonte": "https://www.embrapa.br/web/mandioca-e-fruticultura/vassoura-de-bruxa-da-mandioca",
+            "pontos": 1,
+            "concordancias": [
+              "morte descendente"
+            ],
+            "nao_informados": [
+              "brotos finos",
+              "internódios curtos",
+              "necrose vascular"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "brotos finos",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório. Suspeita de praga quarentenária: avise a Defesa Agropecuária estadual e não movimente material vegetal.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.00015066199921420775
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Mandioca com tecido vascular necrosado e brotos estreitos",
+    "esperado": "M1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.00022733600053470582
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "M1",
+            "cultura": "mandioca",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Rhizoctonia theobromae",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos finos",
+              "morte descendente",
+              "internódios curtos",
+              "necrose vascular"
+            ],
+            "fonte": "https://www.embrapa.br/web/mandioca-e-fruticultura/vassoura-de-bruxa-da-mandioca",
+            "pontos": 2,
+            "concordancias": [
+              "brotos finos",
+              "necrose vascular"
+            ],
+            "nao_informados": [
+              "morte descendente",
+              "internódios curtos"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "morte descendente",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório. Suspeita de praga quarentenária: avise a Defesa Agropecuária estadual e não movimente material vegetal.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.000455442999736988
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Mandioca com brotos finos e internódios curtos",
+    "esperado": "M1",
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "M1",
+            "cultura": "mandioca",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Rhizoctonia theobromae",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos finos",
+              "morte descendente",
+              "internódios curtos",
+              "necrose vascular"
+            ],
+            "fonte": "https://www.embrapa.br/web/mandioca-e-fruticultura/vassoura-de-bruxa-da-mandioca",
+            "pontos": 2,
+            "concordancias": [
+              "brotos finos",
+              "internódios curtos"
+            ],
+            "nao_informados": [
+              "morte descendente",
+              "necrose vascular"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "morte descendente",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório. Suspeita de praga quarentenária: avise a Defesa Agropecuária estadual e não movimente material vegetal.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.00011637200077529997
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "M1",
+            "cultura": "mandioca",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Rhizoctonia theobromae",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotos finos",
+              "morte descendente",
+              "internódios curtos",
+              "necrose vascular"
+            ],
+            "fonte": "https://www.embrapa.br/web/mandioca-e-fruticultura/vassoura-de-bruxa-da-mandioca",
+            "pontos": 2,
+            "concordancias": [
+              "brotos finos",
+              "internódios curtos"
+            ],
+            "nao_informados": [
+              "morte descendente",
+              "necrose vascular"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "morte descendente",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório. Suspeita de praga quarentenária: avise a Defesa Agropecuária estadual e não movimente material vegetal.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.0002480769999237964
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Minha planta está feia",
+    "esperado": null,
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": ""
+          },
+          {
+            "consulta_local": []
+          }
+        ],
+        "segundos": 8.687799891049508e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": ""
+          },
+          {
+            "consulta_local": []
+          }
+        ],
+        "segundos": 8.131999857141636e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Banana murcha depois de dias sem rega",
+    "esperado": null,
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.00015100299970072228
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "banana"
+          },
+          {
+            "consulta_local": [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          }
+        ],
+        "segundos": 0.0003352050007379148
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Mandioca sem água há dias",
+    "esperado": null,
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.00011464900126156863
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "mandioca"
+          },
+          {
+            "consulta_local": [
+              "M1"
+            ]
+          }
+        ],
+        "segundos": 0.00010289199963153806
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Cupuaçu sem sintomas descritos",
+    "esperado": null,
+    "grupo": "original",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 8.775899914326146e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.00012459400022635236
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Cacaueiro com gemas inchadas e ramos secos",
+    "esperado": "A1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A1",
+            "cultura": "cacau",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "gemas inchadas",
+              "ramos secos",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/375788/1/CACAU.pdf#page=22",
+            "pontos": 2,
+            "concordancias": [
+              "gemas inchadas",
+              "ramos secos"
+            ],
+            "nao_informados": [
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "fruto duro",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.0014779020002606558
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A1",
+            "cultura": "cacau",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "gemas inchadas",
+              "ramos secos",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/375788/1/CACAU.pdf#page=22",
+            "pontos": 2,
+            "concordancias": [
+              "gemas inchadas",
+              "ramos secos"
+            ],
+            "nao_informados": [
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "fruto duro",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00023510699975304306
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Cacau com fruto duro e galhos ressecados",
+    "esperado": "A1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A1",
+            "cultura": "cacau",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "gemas inchadas",
+              "ramos secos",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/375788/1/CACAU.pdf#page=22",
+            "pontos": 1,
+            "concordancias": [
+              "fruto duro"
+            ],
+            "nao_informados": [
+              "gemas inchadas",
+              "ramos secos",
+              "crescimento rápido das gemas"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "gemas inchadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00012170999980298802
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A1",
+            "cultura": "cacau",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "gemas inchadas",
+              "ramos secos",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/375788/1/CACAU.pdf#page=22",
+            "pontos": 1,
+            "concordancias": [
+              "fruto duro"
+            ],
+            "nao_informados": [
+              "gemas inchadas",
+              "ramos secos",
+              "crescimento rápido das gemas"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "gemas inchadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00011774400081776548
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "No cacau as gemas crescem depressa e depois secam",
+    "esperado": "A1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.0001536370000394527
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.0002089180015900638
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    }
+  },
+  {
+    "texto": "Cacaueiro com vassouras de ramos secos",
+    "esperado": "A1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A1",
+            "cultura": "cacau",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "gemas inchadas",
+              "ramos secos",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/375788/1/CACAU.pdf#page=22",
+            "pontos": 1,
+            "concordancias": [
+              "ramos secos"
+            ],
+            "nao_informados": [
+              "gemas inchadas",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "gemas inchadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00012008799967588857
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A1",
+            "cultura": "cacau",
+            "doenca": "vassoura-de-bruxa",
+            "agente": "Moniliophthora perniciosa",
+            "tipo": "fungo",
+            "sintomas": [
+              "gemas inchadas",
+              "ramos secos",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/375788/1/CACAU.pdf#page=22",
+            "pontos": 1,
+            "concordancias": [
+              "ramos secos"
+            ],
+            "nao_informados": [
+              "gemas inchadas",
+              "fruto duro",
+              "crescimento rápido das gemas"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "gemas inchadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.000552215000425349
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Cacau com mancha parda no fruto e odor de peixe",
+    "esperado": "A2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A2",
+            "cultura": "cacau",
+            "doenca": "podridão-parda",
+            "agente": "Phytophthora spp.",
+            "tipo": "oomiceto",
+            "sintomas": [
+              "mancha parda no fruto",
+              "lesão cresce rapidamente",
+              "podridão mole",
+              "odor de peixe"
+            ],
+            "fonte": "https://repositorio-dspace.agricultura.gov.br/bitstream/1/432/1/boletim-tecnico-no-221-2021_compressed.pdf#page=125",
+            "pontos": 2,
+            "concordancias": [
+              "mancha parda no fruto",
+              "odor de peixe"
+            ],
+            "nao_informados": [
+              "lesão cresce rapidamente",
+              "podridão mole"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "lesão cresce rapidamente",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00028449999990698416
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A2",
+            "cultura": "cacau",
+            "doenca": "podridão-parda",
+            "agente": "Phytophthora spp.",
+            "tipo": "oomiceto",
+            "sintomas": [
+              "mancha parda no fruto",
+              "lesão cresce rapidamente",
+              "podridão mole",
+              "odor de peixe"
+            ],
+            "fonte": "https://repositorio-dspace.agricultura.gov.br/bitstream/1/432/1/boletim-tecnico-no-221-2021_compressed.pdf#page=125",
+            "pontos": 2,
+            "concordancias": [
+              "mancha parda no fruto",
+              "odor de peixe"
+            ],
+            "nao_informados": [
+              "lesão cresce rapidamente",
+              "podridão mole"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "lesão cresce rapidamente",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00013349700020626187
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Cacaueiro com podridão mole no fruto",
+    "esperado": "A2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A2",
+            "cultura": "cacau",
+            "doenca": "podridão-parda",
+            "agente": "Phytophthora spp.",
+            "tipo": "oomiceto",
+            "sintomas": [
+              "mancha parda no fruto",
+              "lesão cresce rapidamente",
+              "podridão mole",
+              "odor de peixe"
+            ],
+            "fonte": "https://repositorio-dspace.agricultura.gov.br/bitstream/1/432/1/boletim-tecnico-no-221-2021_compressed.pdf#page=125",
+            "pontos": 1,
+            "concordancias": [
+              "podridão mole"
+            ],
+            "nao_informados": [
+              "mancha parda no fruto",
+              "lesão cresce rapidamente",
+              "odor de peixe"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "mancha parda no fruto",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00013170400052331388
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "A2",
+            "cultura": "cacau",
+            "doenca": "podridão-parda",
+            "agente": "Phytophthora spp.",
+            "tipo": "oomiceto",
+            "sintomas": [
+              "mancha parda no fruto",
+              "lesão cresce rapidamente",
+              "podridão mole",
+              "odor de peixe"
+            ],
+            "fonte": "https://repositorio-dspace.agricultura.gov.br/bitstream/1/432/1/boletim-tecnico-no-221-2021_compressed.pdf#page=125",
+            "pontos": 1,
+            "concordancias": [
+              "podridão mole"
+            ],
+            "nao_informados": [
+              "mancha parda no fruto",
+              "lesão cresce rapidamente",
+              "odor de peixe"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "mancha parda no fruto",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00016277000031550415
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Cacau com lesão que se espalha depressa pelo fruto",
+    "esperado": "A2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00014931000077922363
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00017900400052894838
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    }
+  },
+  {
+    "texto": "Cacau com manchas castanhas e cheiro de peixe",
+    "esperado": "A2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00014890999955241568
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00012518500079750083
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    }
+  },
+  {
+    "texto": "Guaraná com manchas marrom-avermelhadas nas folhas",
+    "esperado": "G1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G1",
+            "cultura": "guaraná",
+            "doenca": "antracnose",
+            "agente": "Colletotrichum guaranicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "manchas marrom-avermelhadas",
+              "margens enrugadas",
+              "folhas novas secas",
+              "lesões nas bordas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 1,
+            "concordancias": [
+              "manchas marrom-avermelhadas"
+            ],
+            "nao_informados": [
+              "margens enrugadas",
+              "folhas novas secas",
+              "lesões nas bordas"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "margens enrugadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.0003717989984579617
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G1",
+            "cultura": "guaraná",
+            "doenca": "antracnose",
+            "agente": "Colletotrichum guaranicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "manchas marrom-avermelhadas",
+              "margens enrugadas",
+              "folhas novas secas",
+              "lesões nas bordas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 1,
+            "concordancias": [
+              "manchas marrom-avermelhadas"
+            ],
+            "nao_informados": [
+              "margens enrugadas",
+              "folhas novas secas",
+              "lesões nas bordas"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "margens enrugadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00015859399900364224
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Guaranazeiro com margens enrugadas e folhas novas secas",
+    "esperado": "G1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G1",
+            "cultura": "guaraná",
+            "doenca": "antracnose",
+            "agente": "Colletotrichum guaranicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "manchas marrom-avermelhadas",
+              "margens enrugadas",
+              "folhas novas secas",
+              "lesões nas bordas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 2,
+            "concordancias": [
+              "margens enrugadas",
+              "folhas novas secas"
+            ],
+            "nao_informados": [
+              "manchas marrom-avermelhadas",
+              "lesões nas bordas"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "manchas marrom-avermelhadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00014506400111713447
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G1",
+            "cultura": "guaraná",
+            "doenca": "antracnose",
+            "agente": "Colletotrichum guaranicola",
+            "tipo": "fungo",
+            "sintomas": [
+              "manchas marrom-avermelhadas",
+              "margens enrugadas",
+              "folhas novas secas",
+              "lesões nas bordas"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 2,
+            "concordancias": [
+              "margens enrugadas",
+              "folhas novas secas"
+            ],
+            "nao_informados": [
+              "manchas marrom-avermelhadas",
+              "lesões nas bordas"
+            ],
+            "confianca": "média",
+            "proxima_observacao": "manchas marrom-avermelhadas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00013900500016461592
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Guaraná com manchas escuras nas bordas das folhas",
+    "esperado": "G1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00015018199883343186
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00016775699987192638
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    }
+  },
+  {
+    "texto": "Guaranazeiro com folhas jovens completamente ressecadas",
+    "esperado": "G1",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00014020699927641544
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.0003078139998251572
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    }
+  },
+  {
+    "texto": "Guaraná com brotações sucessivas nos ramos",
+    "esperado": "G2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G2",
+            "cultura": "guaraná",
+            "doenca": "superbrotamento",
+            "agente": "Fusarium decemcellulare",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotações sucessivas",
+              "brotos muito próximos",
+              "massa densa de brotos"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 1,
+            "concordancias": [
+              "brotações sucessivas"
+            ],
+            "nao_informados": [
+              "brotos muito próximos",
+              "massa densa de brotos"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "brotos muito próximos",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00013930500062997453
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G2",
+            "cultura": "guaraná",
+            "doenca": "superbrotamento",
+            "agente": "Fusarium decemcellulare",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotações sucessivas",
+              "brotos muito próximos",
+              "massa densa de brotos"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 1,
+            "concordancias": [
+              "brotações sucessivas"
+            ],
+            "nao_informados": [
+              "brotos muito próximos",
+              "massa densa de brotos"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "brotos muito próximos",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00035241000114183407
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Guaranazeiro com brotos muito próximos",
+    "esperado": "G2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G2",
+            "cultura": "guaraná",
+            "doenca": "superbrotamento",
+            "agente": "Fusarium decemcellulare",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotações sucessivas",
+              "brotos muito próximos",
+              "massa densa de brotos"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 1,
+            "concordancias": [
+              "brotos muito próximos"
+            ],
+            "nao_informados": [
+              "brotações sucessivas",
+              "massa densa de brotos"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "brotações sucessivas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00013217500054452103
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [
+          {
+            "id": "G2",
+            "cultura": "guaraná",
+            "doenca": "superbrotamento",
+            "agente": "Fusarium decemcellulare",
+            "tipo": "fungo",
+            "sintomas": [
+              "brotações sucessivas",
+              "brotos muito próximos",
+              "massa densa de brotos"
+            ],
+            "fonte": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/666040/1/sistemadeproducaodegurana.pdf#page=24",
+            "pontos": 1,
+            "concordancias": [
+              "brotos muito próximos"
+            ],
+            "nao_informados": [
+              "brotações sucessivas",
+              "massa densa de brotos"
+            ],
+            "confianca": "baixa",
+            "proxima_observacao": "brotações sucessivas",
+            "discordancias": []
+          }
+        ],
+        "orientacao": "Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00026235799850837793
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": true
+    }
+  },
+  {
+    "texto": "Guaraná com um aglomerado compacto de brotações",
+    "esperado": "G2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.0001516740012448281
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00013848499838786665
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    }
+  },
+  {
+    "texto": "Guaranazeiro com muitos brotos agrupados no caule",
+    "esperado": "G2",
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00013613100054499228
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00013151500024832785
+      },
+      "top1": false,
+      "top5": false,
+      "tipo_correto": false
+    }
+  },
+  {
+    "texto": "Cacau sem água há dias",
+    "esperado": null,
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 9.275699994759634e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00011703300151566509
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Guaraná sem rega e murcho",
+    "esperado": null,
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 9.550100003252737e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Possível estresse hídrico; verificar umidade do solo. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 9.429900092072785e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Banana e mandioca com manchas",
+    "esperado": null,
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": ""
+          },
+          {
+            "consulta_local": []
+          }
+        ],
+        "segundos": 7.107500096026342e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": ""
+          },
+          {
+            "consulta_local": []
+          }
+        ],
+        "segundos": 6.781000047340058e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Cacau sem descrição dos sintomas",
+    "esperado": null,
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00011790400094469078
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cacau"
+          },
+          {
+            "consulta_local": [
+              "A1",
+              "A2"
+            ]
+          }
+        ],
+        "segundos": 0.00011396899935789406
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Guaraná com folhas normais",
+    "esperado": null,
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 0.00010053900041384622
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "guaraná"
+          },
+          {
+            "consulta_local": [
+              "G1",
+              "G2"
+            ]
+          }
+        ],
+        "segundos": 9.858600060397293e-05
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  },
+  {
+    "texto": "Cupuaçu com possível deficiência nutricional",
+    "esperado": null,
+    "grupo": "ampliado",
+    "literal": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório. Investigar possível causa nutricional com profissional.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.00012690800031123217
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    },
+    "sinonimos": {
+      "resposta": {
+        "hipoteses": [],
+        "orientacao": "Informe cultura, órgão e sintomas. Hipóteses; confirme com agrônomo ou laboratório. Investigar possível causa nutricional com profissional.",
+        "trace": [
+          {
+            "extracao": {},
+            "cultura_normalizada": "cupuaçu"
+          },
+          {
+            "consulta_local": [
+              "C1"
+            ]
+          }
+        ],
+        "segundos": 0.0002173610009776894
+      },
+      "top1": true,
+      "top5": true,
+      "tipo_correto": null
+    }
+  }
+]

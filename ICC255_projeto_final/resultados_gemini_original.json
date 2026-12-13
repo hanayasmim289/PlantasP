@@ -1,0 +1,640 @@
+[
+  {
+    "texto":"Bananeira com riscos castanhos por baixo das folhas e tecido morto",
+    "esperado":"B1",
+    "agente_top1":false,
+    "agente_top5":false,
+    "palavras_top1":false,
+    "palavras_top5":false,
+    "llm_top1":true,
+    "llm_top5":true,
+    "resposta_llm":[
+      "Sigatoka-negra",
+      "Sigatoka-amarela",
+      "Mancha-de-cordana",
+      "Estria da bananeira"
+    ],
+    "tokens_llm":660.0,
+    "resposta_agente":{
+      "hipoteses":[
+
+      ],
+      "orientacao":"Informe a cultura, a parte afetada e os sintomas. Procure um agrônomo ou laboratório para confirmar.",
+      "trace":[
+        {
+          "extracao":{
+            "cultura":"bananeira",
+            "orgao":"folha",
+            "sintomas":[
+              "riscos castanhos",
+              "necrose"
+            ],
+            "falta_agua":false
+          }
+        },
+        {
+          "consulta_local":[
+
+          ]
+        }
+      ],
+      "tokens":918,
+      "segundos":11.896568225
+    },
+    "erro":null
+  },
+  {
+    "texto":"Na banana aparecem riscos escuros na parte de baixo da folha",
+    "esperado":"B1",
+    "agente_top1":false,
+    "agente_top5":false,
+    "palavras_top1":false,
+    "palavras_top5":false,
+    "llm_top1":true,
+    "llm_top5":true,
+    "resposta_llm":[
+      "Sigatoka-negra",
+      "Sigatoka-amarela",
+      "Estria da bananeira",
+      "Cladosporiose"
+    ],
+    "tokens_llm":658.0,
+    "resposta_agente":{
+      "hipoteses":[
+
+      ],
+      "orientacao":"Informe a cultura, a parte afetada e os sintomas. Procure um agrônomo ou laboratório para confirmar.",
+      "trace":[
+        {
+          "extracao":{
+            "cultura":"banana",
+            "orgao":"folha",
+            "sintomas":[
+              "riscos escuros"
+            ],
+            "falta_agua":false
+          }
+        },
+        {
+          "consulta_local":[
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "tokens":556,
+      "segundos":11.841607724
+    },
+    "erro":null
+  },
+  {
+    "texto":"Folhas da bananeira com manchas de contorno desigual e partes mortas",
+    "esperado":"B1",
+    "agente_top1":false,
+    "agente_top5":false,
+    "palavras_top1":false,
+    "palavras_top5":false,
+    "llm_top1":true,
+    "llm_top5":true,
+    "resposta_llm":[
+      "Sigatoka-negra",
+      "Sigatoka-amarela",
+      "Mancha-cordana",
+      "Mancha-de-deightoniella",
+      "Antracnose"
+    ],
+    "tokens_llm":573.0,
+    "resposta_agente":{
+      "hipoteses":[
+
+      ],
+      "orientacao":"Informe a cultura, a parte afetada e os sintomas. Procure um agrônomo ou laboratório para confirmar.",
+      "trace":[
+        {
+          "extracao":{
+            "cultura":"bananeira",
+            "orgao":"folha",
+            "sintomas":[
+              "manchas irregulares",
+              "necrose"
+            ],
+            "falta_agua":false
+          }
+        },
+        {
+          "consulta_local":[
+
+          ]
+        }
+      ],
+      "tokens":799,
+      "segundos":9.041260162
+    },
+    "erro":null
+  },
+  {
+    "texto":"Banana com estrias marrons e manchas irregulares",
+    "esperado":"B1",
+    "agente_top1":true,
+    "agente_top5":true,
+    "palavras_top1":true,
+    "palavras_top5":true,
+    "llm_top1":true,
+    "llm_top5":true,
+    "resposta_llm":[
+      "Sigatoka-negra",
+      "Sigatoka-amarela",
+      "Estria da bananeira",
+      "Antracnose",
+      "Mancha-de-cordana"
+    ],
+    "tokens_llm":675.0,
+    "resposta_agente":{
+      "hipoteses":[
+        {
+          "id":"B1",
+          "cultura":"banana",
+          "doenca":"sigatoka-negra",
+          "agente":"Pseudocercospora fijiensis",
+          "tipo":"fungo",
+          "sintomas":[
+            "estrias marrons",
+            "face inferior",
+            "necrose",
+            "bordas irregulares"
+          ],
+          "fonte":"https:\/\/www.atermaisdigital.cnptia.embrapa.br\/web\/banana\/doencas",
+          "pontos":1,
+          "concordancias":[
+            "estrias marrons"
+          ],
+          "nao_informados":[
+            "face inferior",
+            "necrose",
+            "bordas irregulares"
+          ],
+          "proxima_observacao":"face inferior",
+          "confianca":"baixa"
+        }
+      ],
+      "orientacao":"Procure um agrônomo ou laboratório para confirmar.",
+      "trace":[
+        {
+          "extracao":{
+            "cultura":"Banana",
+            "orgao":"desconhecido",
+            "sintomas":[
+              "estrias marrons",
+              "manchas irregulares"
+            ],
+            "falta_agua":false
+          }
+        },
+        {
+          "consulta_local":[
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "tokens":699,
+      "segundos":21.556151521
+    },
+    "erro":null
+  },
+  {
+    "texto":"Bananeira com riscos amarelados na parte de cima da folha",
+    "esperado":"B2",
+    "agente_top1":false,
+    "agente_top5":false,
+    "palavras_top1":false,
+    "palavras_top5":false,
+    "llm_top1":true,
+    "llm_top5":true,
+    "resposta_llm":[
+      "Sigatoka-amarela",
+      "Estria da bananeira",
+      "Sigatoka-negra",
+      "Mosaico da bananeira"
+    ],
+    "tokens_llm":727.0,
+    "resposta_agente":{
+      "hipoteses":[
+
+      ],
+      "orientacao":"Informe a cultura, a parte afetada e os sintomas. Procure um agrônomo ou laboratório para confirmar.",
+      "trace":[
+        {
+          "extracao":{
+            "cultura":"bananeira",
+            "orgao":"folha",
+            "sintomas":[
+              "riscos amarelados"
+            ],
+            "falta_agua":false
+          }
+        },
+        {
+          "consulta_local":[
+
+          ]
+        }
+      ],
+      "tokens":661,
+      "segundos":18.931864583
+    },
+    "erro":null
+  },
+  {
+    "texto":"Banana com manchas ovais de contorno bem definido",
+    "esperado":"B2",
+    "agente_top1":false,
+    "agente_top5":false,
+    "palavras_top1":false,
+    "palavras_top5":false,
+    "llm_top1":false,
+    "llm_top5":true,
+    "resposta_llm":[
+      "Mancha-de-cordana",
+      "Sigatoka-amarela",
+      "Sigatoka-negra",
+      "Mancha-losango",
+      "Antracnose"
+    ],
+    "tokens_llm":897.0,
+    "resposta_agente":{
+      "hipoteses":[
+
+      ],
+      "orientacao":"Informe a cultura, a parte afetada e os sintomas. Procure um agrônomo ou laboratório para confirmar.",
+      "trace":[
+        {
+          "extracao":{
+            "cultura":"banana",
+            "orgao":"desconhecido",
+            "sintomas":[
+              "manchas ovais de contorno bem definido"
+            ],
+            "falta_agua":false
+          }
+        },
+        {
+          "consulta_local":[
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "tokens":1115,
+      "segundos":21.041431362
+    },
+    "erro":null
+  },
+  {
+    "texto":"Folhas da banana com linhas amarelas e lesões alongadas",
+    "esperado":"B2",
+    "agente_top1":false,
+    "agente_top5":false,
+    "palavras_top1":false,
+    "palavras_top5":false,
+    "llm_top1":true,
+    "llm_top5":true,
+    "resposta_llm":[
+      "Sigatoka-amarela",
+      "Estria da bananeira",
+      "Sigatoka-negra",
+      "Mosaico da bananeira"
+    ],
+    "tokens_llm":678.0,
+    "resposta_agente":{
+      "hipoteses":[
+
+      ],
+      "orientacao":"Informe a cultura, a parte afetada e os sintomas. Procure um agrônomo ou laboratório para confirmar.",
+      "trace":[
+        {
+          "extracao":{
+            "cultura":"banana",
+            "orgao":"folha",
+            "sintomas":[
+              "linhas amarelas",
+              "lesões alongadas"
+            ],
+            "falta_agua":false
+          }
+        },
+        {
+          "consulta_local":[
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "tokens":524,
+      "segundos":13.022214358
+    },
+    "erro":null
+  },
+  {
+    "texto":"Banana com estrias amarelas na face superior",
+    "esperado":"B2",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h58m38.850325946s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21518s'}]}}"
+  },
+  {
+    "texto":"As folhas novas da banana amarelaram e o fruto ficou marrom",
+    "esperado":"B3",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h58m37.783539666s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21517s'}]}}"
+  },
+  {
+    "texto":"Bananeira com folhas partidas e apodrecimento seco",
+    "esperado":"B3",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h58m9.394302859s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21489s'}]}}"
+  },
+  {
+    "texto":"Fruto da banana escurecido e folhas novas amarelas",
+    "esperado":"B3",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "texto":"Banana com podridão seca e fruto pardo",
+    "esperado":"B3",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m48.877575593s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21468s'}]}}"
+  },
+  {
+    "texto":"Bananeira murcha com cheiro ruim e base apodrecida",
+    "esperado":"B4",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m47.792128676s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21467s'}]}}"
+  },
+  {
+    "texto":"O rizoma da banana está apodrecendo e tem mau cheiro",
+    "esperado":"B4",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m36.98725693s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21456s'}]}}"
+  },
+  {
+    "texto":"Banana com pseudocaule apodrecido e folhas murchas",
+    "esperado":"B4",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m35.910941287s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21455s'}]}}"
+  },
+  {
+    "texto":"Banana com rizoma podre e odor fétido",
+    "esperado":"B4",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m34.836485815s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21454s'}]}}"
+  },
+  {
+    "texto":"Cupuaçuzeiro com muitos brotos nos lados dos galhos e ramos grossos",
+    "esperado":"C1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m33.769759473s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21453s'}]}}"
+  },
+  {
+    "texto":"Cupuaçu com flores ressecadas e frutos escurecidos",
+    "esperado":"C1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m32.696933262s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21452s'}]}}"
+  },
+  {
+    "texto":"Galhos do cupuaçu ficaram grossos e nasceram brotações laterais",
+    "esperado":"C1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m31.629724463s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21451s'}]}}"
+  },
+  {
+    "texto":"Cupuaçu com ramos engrossados e flores secas",
+    "esperado":"C1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "texto":"Mandioca com brotações delgadas e pouca distância entre os nós",
+    "esperado":"M1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m17.776766413s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21437s'}]}}"
+  },
+  {
+    "texto":"Ramos da mandioca morrendo da ponta para baixo",
+    "esperado":"M1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m16.705298917s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21436s'}]}}"
+  },
+  {
+    "texto":"Mandioca com tecido vascular necrosado e brotos estreitos",
+    "esperado":"M1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h57m15.638823674s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21435s'}]}}"
+  },
+  {
+    "texto":"Mandioca com brotos finos e internódios curtos",
+    "esperado":"M1",
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h56m47.704497364s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21407s'}]}}"
+  },
+  {
+    "texto":"Minha planta está feia",
+    "esperado":null,
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h56m27.52894238s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21387s'}]}}"
+  },
+  {
+    "texto":"Banana murcha depois de dias sem rega",
+    "esperado":null,
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h56m26.459765357s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21386s'}]}}"
+  },
+  {
+    "texto":"Mandioca sem água há dias",
+    "esperado":null,
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h56m25.385611553s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21385s'}]}}"
+  },
+  {
+    "texto":"Cupuaçu sem sintomas descritos",
+    "esperado":null,
+    "agente_top1":null,
+    "agente_top5":null,
+    "palavras_top1":null,
+    "palavras_top5":null,
+    "llm_top1":null,
+    "llm_top5":null,
+    "resposta_llm":null,
+    "tokens_llm":null,
+    "resposta_agente":null,
+    "erro":"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.\\nPlease retry in 5h56m24.321491762s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com\/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https:\/\/aistudio.google.com\/docs\/rate-limits'}]}, {'@type': 'type.googleapis.com\/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https:\/\/aistudio.google.com\/docs\/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com\/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com\/google.rpc.RetryInfo', 'retryDelay': '21384s'}]}}"
+  }
+]
